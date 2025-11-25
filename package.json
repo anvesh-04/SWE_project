@@ -1,0 +1,16 @@
+{
+  "name": "carbon-footprint-monitoring-system",
+  "version": "1.0.0",
+  "description": "MERN stack Carbon Footprint Monitoring System",
+  "scripts": {
+    "install:all": "cd server && npm install && cd ../client && npm install",
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm run dev",
+    "start:server": "cd server && npm start",
+    "build:client": "cd client && npm run build"
+  },
+  "keywords": ["carbon", "footprint", "monitoring", "mern", "react", "node"],
+  "author": "",
+  "license": "ISC"
+}
+
